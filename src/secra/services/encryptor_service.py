@@ -1,6 +1,6 @@
 """
 Encryptor_Service is a class which whole purpose is to encrypt 
-or decrypt data.
+or decrypt data. Simple as that.
 """
 
 import base64, os
